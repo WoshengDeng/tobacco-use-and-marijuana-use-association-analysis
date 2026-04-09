@@ -1,0 +1,19 @@
+# Ignore R history and workspace files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Ignore renv local package library (keep renv.lock for reproducibility)
+renv/library/
+
+# Ignore raw data files in the data folder (keep README.md)
+data/*.rda
+data/*.rds
+
+# Ignore temporary files and logs
+*.log
+*.tmp
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db

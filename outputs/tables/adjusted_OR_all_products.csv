@@ -1,0 +1,251 @@
+"Tobacco","Variable","OR","CI_lower","CI_upper","p_value"
+"cigarettes","cigarettes1_Ever",1.869,1.496,2.336,0
+"cigarettes","cigarettes2_Past12M",2.04,1.612,2.582,0
+"cigarettes","cigarettes3_Current",2.402,1.938,2.978,0
+"cigarettes","income$10K to $24K",1.004,0.754,1.338,0.9761
+"cigarettes","income$25K to $49K",0.9,0.719,1.127,0.3524
+"cigarettes","income$50K to $99K",0.694,0.554,0.871,0.0019
+"cigarettes","income$100K or more",0.551,0.419,0.725,0
+"cigarettes","educationGED",1.173,0.812,1.694,0.3915
+"cigarettes","educationHigh school",0.915,0.674,1.241,0.5633
+"cigarettes","educationSome college",1.01,0.768,1.33,0.9407
+"cigarettes","educationBachelor or advanced",0.697,0.531,0.916,0.0104
+"cigarettes","age_group25 to 34",0.669,0.558,0.803,0
+"cigarettes","age_group35 to 44",0.478,0.374,0.61,0
+"cigarettes","age_group45 to 54",0.345,0.264,0.45,0
+"cigarettes","age_group55 to 64",0.233,0.181,0.302,0
+"cigarettes","age_group65 or more",0.182,0.132,0.249,0
+"cigarettes","genderFemale",0.801,0.698,0.919,0.0019
+"cigarettes","raceBlack",1.317,1.085,1.598,0.006
+"cigarettes","raceOther",1.199,0.983,1.463,0.0731
+"cigarettes","regionMidwest",1.07,0.855,1.338,0.5502
+"cigarettes","regionSouth",0.796,0.639,0.993,0.0429
+"cigarettes","regionWest",1.096,0.86,1.399,0.4532
+"cigarettes","bmiNormal",0.736,0.491,1.104,0.1362
+"cigarettes","bmiOverweight",0.609,0.4,0.925,0.0208
+"cigarettes","bmiObese",0.686,0.463,1.017,0.0601
+"e_product","e_product1_Ever",1.854,1.583,2.173,0
+"e_product","e_product2_Past12M",1.76,1.37,2.26,0
+"e_product","e_product3_Current",1.86,1.554,2.225,0
+"e_product","income$10K to $24K",0.997,0.746,1.333,0.9857
+"e_product","income$25K to $49K",0.865,0.694,1.079,0.1951
+"e_product","income$50K to $99K",0.68,0.544,0.85,0.001
+"e_product","income$100K or more",0.547,0.42,0.712,0
+"e_product","educationGED",1.149,0.803,1.642,0.4426
+"e_product","educationHigh school",0.894,0.66,1.21,0.4623
+"e_product","educationSome college",0.947,0.724,1.238,0.6845
+"e_product","educationBachelor or advanced",0.668,0.508,0.878,0.0044
+"e_product","age_group25 to 34",0.797,0.676,0.939,0.0075
+"e_product","age_group35 to 44",0.68,0.548,0.843,6e-04
+"e_product","age_group45 to 54",0.528,0.409,0.681,0
+"e_product","age_group55 to 64",0.379,0.303,0.473,0
+"e_product","age_group65 or more",0.311,0.233,0.413,0
+"e_product","genderFemale",0.801,0.699,0.918,0.0017
+"e_product","raceBlack",1.282,1.052,1.563,0.0145
+"e_product","raceOther",1.22,0.994,1.497,0.0575
+"e_product","regionMidwest",1.083,0.857,1.367,0.499
+"e_product","regionSouth",0.803,0.639,1.008,0.0578
+"e_product","regionWest",1.094,0.85,1.407,0.4819
+"e_product","bmiNormal",0.749,0.5,1.121,0.1576
+"e_product","bmiOverweight",0.627,0.415,0.949,0.0277
+"e_product","bmiObese",0.701,0.477,1.03,0.0696
+"trad_cigar","trad_cigar1_Ever",1.373,1.166,1.618,2e-04
+"trad_cigar","trad_cigar2_Past12M",1.141,0.892,1.46,0.2888
+"trad_cigar","trad_cigar3_Current",1.24,0.884,1.74,0.2093
+"trad_cigar","income$10K to $24K",0.992,0.743,1.325,0.9556
+"trad_cigar","income$25K to $49K",0.851,0.684,1.058,0.1439
+"trad_cigar","income$50K to $99K",0.644,0.515,0.805,2e-04
+"trad_cigar","income$100K or more",0.492,0.378,0.64,0
+"trad_cigar","educationGED",1.22,0.847,1.758,0.2819
+"trad_cigar","educationHigh school",0.915,0.67,1.251,0.5735
+"trad_cigar","educationSome college",0.959,0.722,1.273,0.7679
+"trad_cigar","educationBachelor or advanced",0.614,0.462,0.817,0.0011
+"trad_cigar","age_group25 to 34",0.759,0.643,0.897,0.0015
+"trad_cigar","age_group35 to 44",0.577,0.459,0.724,0
+"trad_cigar","age_group45 to 54",0.418,0.327,0.535,0
+"trad_cigar","age_group55 to 64",0.281,0.224,0.352,0
+"trad_cigar","age_group65 or more",0.212,0.159,0.282,0
+"trad_cigar","genderFemale",0.85,0.734,0.984,0.0302
+"trad_cigar","raceBlack",1.255,1.032,1.527,0.0237
+"trad_cigar","raceOther",1.221,1.008,1.478,0.0413
+"trad_cigar","regionMidwest",1.104,0.88,1.384,0.3886
+"trad_cigar","regionSouth",0.812,0.647,1.019,0.0713
+"trad_cigar","regionWest",1.093,0.856,1.395,0.4695
+"trad_cigar","bmiNormal",0.722,0.483,1.08,0.1116
+"trad_cigar","bmiOverweight",0.596,0.397,0.897,0.0137
+"trad_cigar","bmiObese",0.662,0.452,0.971,0.0351
+"cigarillo","cigarillo1_Ever",1.769,1.505,2.079,0
+"cigarillo","cigarillo2_Past12M",1.442,1.057,1.969,0.0217
+"cigarillo","cigarillo3_Current",2.531,1.967,3.258,0
+"cigarillo","income$10K to $24K",0.994,0.741,1.333,0.9664
+"cigarillo","income$25K to $49K",0.876,0.705,1.088,0.2282
+"cigarillo","income$50K to $99K",0.673,0.536,0.845,9e-04
+"cigarillo","income$100K or more",0.522,0.399,0.684,0
+"cigarillo","educationGED",1.174,0.819,1.683,0.3782
+"cigarillo","educationHigh school",0.928,0.689,1.249,0.6164
+"cigarillo","educationSome college",0.968,0.741,1.265,0.8084
+"cigarillo","educationBachelor or advanced",0.662,0.506,0.865,0.003
+"cigarillo","age_group25 to 34",0.667,0.562,0.792,0
+"cigarillo","age_group35 to 44",0.521,0.418,0.65,0
+"cigarillo","age_group45 to 54",0.398,0.309,0.511,0
+"cigarillo","age_group55 to 64",0.273,0.218,0.342,0
+"cigarillo","age_group65 or more",0.216,0.162,0.288,0
+"cigarillo","genderFemale",0.9,0.781,1.038,0.1459
+"cigarillo","raceBlack",1.127,0.926,1.373,0.2291
+"cigarillo","raceOther",1.209,0.991,1.476,0.0614
+"cigarillo","regionMidwest",1.064,0.853,1.329,0.5773
+"cigarillo","regionSouth",0.785,0.632,0.976,0.0296
+"cigarillo","regionWest",1.075,0.846,1.366,0.5495
+"cigarillo","bmiNormal",0.726,0.487,1.082,0.1139
+"cigarillo","bmiOverweight",0.591,0.393,0.888,0.012
+"cigarillo","bmiObese",0.646,0.442,0.944,0.0247
+"filt_cigar","filt_cigar1_Ever",1.37,1.163,1.613,3e-04
+"filt_cigar","filt_cigar2_Past12M",1.544,1.024,2.328,0.0385
+"filt_cigar","filt_cigar3_Current",1.327,0.921,1.913,0.1273
+"filt_cigar","income$10K to $24K",0.999,0.75,1.331,0.993
+"filt_cigar","income$25K to $49K",0.882,0.712,1.092,0.2449
+"filt_cigar","income$50K to $99K",0.676,0.544,0.84,6e-04
+"filt_cigar","income$100K or more",0.521,0.401,0.678,0
+"filt_cigar","educationGED",1.204,0.839,1.726,0.309
+"filt_cigar","educationHigh school",0.907,0.67,1.228,0.5233
+"filt_cigar","educationSome college",0.967,0.738,1.266,0.8034
+"filt_cigar","educationBachelor or advanced",0.637,0.486,0.835,0.0014
+"filt_cigar","age_group25 to 34",0.754,0.636,0.893,0.0014
+"filt_cigar","age_group35 to 44",0.588,0.472,0.734,0
+"filt_cigar","age_group45 to 54",0.436,0.341,0.558,0
+"filt_cigar","age_group55 to 64",0.293,0.235,0.366,0
+"filt_cigar","age_group65 or more",0.222,0.168,0.294,0
+"filt_cigar","genderFemale",0.818,0.711,0.941,0.0056
+"filt_cigar","raceBlack",1.242,1.024,1.506,0.028
+"filt_cigar","raceOther",1.188,0.979,1.443,0.0808
+"filt_cigar","regionMidwest",1.097,0.877,1.372,0.4133
+"filt_cigar","regionSouth",0.807,0.647,1.007,0.0572
+"filt_cigar","regionWest",1.098,0.859,1.404,0.4512
+"filt_cigar","bmiNormal",0.728,0.489,1.084,0.1168
+"filt_cigar","bmiOverweight",0.599,0.399,0.898,0.0139
+"filt_cigar","bmiObese",0.662,0.454,0.966,0.0329
+"pipe","pipe1_Ever",1.618,1.339,1.954,0
+"pipe","pipe2_Past12M",1.241,0.727,2.118,0.4232
+"pipe","pipe3_Current",1.55,0.823,2.92,0.172
+"pipe","income$10K to $24K",1.002,0.752,1.335,0.9894
+"pipe","income$25K to $49K",0.877,0.707,1.087,0.2274
+"pipe","income$50K to $99K",0.672,0.539,0.838,6e-04
+"pipe","income$100K or more",0.518,0.4,0.671,0
+"pipe","educationGED",1.224,0.859,1.746,0.2597
+"pipe","educationHigh school",0.923,0.678,1.257,0.6056
+"pipe","educationSome college",0.963,0.729,1.272,0.7878
+"pipe","educationBachelor or advanced",0.634,0.481,0.835,0.0015
+"pipe","age_group25 to 34",0.75,0.638,0.882,7e-04
+"pipe","age_group35 to 44",0.586,0.471,0.729,0
+"pipe","age_group45 to 54",0.422,0.331,0.538,0
+"pipe","age_group55 to 64",0.275,0.218,0.346,0
+"pipe","age_group65 or more",0.194,0.145,0.261,0
+"pipe","genderFemale",0.872,0.756,1.004,0.0575
+"pipe","raceBlack",1.33,1.096,1.613,0.0044
+"pipe","raceOther",1.218,1.005,1.476,0.0443
+"pipe","regionMidwest",1.087,0.87,1.359,0.4585
+"pipe","regionSouth",0.795,0.638,0.991,0.0417
+"pipe","regionWest",1.091,0.857,1.388,0.4743
+"pipe","bmiNormal",0.767,0.513,1.148,0.1942
+"pipe","bmiOverweight",0.628,0.418,0.945,0.0262
+"pipe","bmiObese",0.705,0.48,1.035,0.0737
+"hookah","hookah1_Ever",1.607,1.398,1.847,0
+"hookah","hookah2_Past12M",1.271,0.985,1.64,0.0651
+"hookah","hookah3_Current",1.224,0.924,1.621,0.1559
+"hookah","income$10K to $24K",1,0.746,1.34,0.9998
+"hookah","income$25K to $49K",0.853,0.687,1.059,0.1473
+"hookah","income$50K to $99K",0.656,0.525,0.82,3e-04
+"hookah","income$100K or more",0.504,0.387,0.657,0
+"hookah","educationGED",1.199,0.84,1.711,0.3135
+"hookah","educationHigh school",0.894,0.656,1.217,0.4713
+"hookah","educationSome college",0.923,0.701,1.217,0.5661
+"hookah","educationBachelor or advanced",0.587,0.444,0.777,3e-04
+"hookah","age_group25 to 34",0.683,0.57,0.818,1e-04
+"hookah","age_group35 to 44",0.571,0.454,0.718,0
+"hookah","age_group45 to 54",0.455,0.355,0.584,0
+"hookah","age_group55 to 64",0.315,0.252,0.394,0
+"hookah","age_group65 or more",0.244,0.184,0.322,0
+"hookah","genderFemale",0.799,0.695,0.918,0.002
+"hookah","raceBlack",1.225,1.009,1.487,0.0407
+"hookah","raceOther",1.184,0.971,1.443,0.0946
+"hookah","regionMidwest",1.112,0.882,1.402,0.3652
+"hookah","regionSouth",0.807,0.64,1.016,0.0673
+"hookah","regionWest",1.062,0.825,1.367,0.634
+"hookah","bmiNormal",0.712,0.477,1.063,0.0952
+"hookah","bmiOverweight",0.583,0.388,0.878,0.0106
+"hookah","bmiObese",0.662,0.454,0.966,0.0327
+"snus","snus1_Ever",1.24,1.026,1.499,0.0264
+"snus","snus2_Past12M",0.927,0.5,1.719,0.8076
+"snus","snus3_Current",1.138,0.704,1.839,0.5937
+"snus","income$10K to $24K",0.997,0.749,1.327,0.9838
+"snus","income$25K to $49K",0.862,0.695,1.07,0.1751
+"snus","income$50K to $99K",0.65,0.523,0.809,2e-04
+"snus","income$100K or more",0.502,0.388,0.649,0
+"snus","educationGED",1.218,0.854,1.737,0.2715
+"snus","educationHigh school",0.9,0.664,1.219,0.49
+"snus","educationSome college",0.964,0.733,1.268,0.7909
+"snus","educationBachelor or advanced",0.631,0.479,0.831,0.0013
+"snus","age_group25 to 34",0.786,0.669,0.924,0.004
+"snus","age_group35 to 44",0.616,0.498,0.764,0
+"snus","age_group45 to 54",0.457,0.358,0.582,0
+"snus","age_group55 to 64",0.303,0.243,0.377,0
+"snus","age_group65 or more",0.226,0.171,0.299,0
+"snus","genderFemale",0.808,0.703,0.93,0.0034
+"snus","raceBlack",1.255,1.036,1.52,0.0211
+"snus","raceOther",1.199,0.991,1.45,0.0618
+"snus","regionMidwest",1.091,0.864,1.377,0.4598
+"snus","regionSouth",0.805,0.641,1.012,0.0632
+"snus","regionWest",1.097,0.856,1.406,0.4607
+"snus","bmiNormal",0.717,0.481,1.069,0.1008
+"snus","bmiOverweight",0.59,0.393,0.886,0.0117
+"snus","bmiObese",0.652,0.447,0.952,0.0271
+"smokeless","smokeless1_Ever",1.336,1.137,1.57,6e-04
+"smokeless","smokeless2_Past12M",0.631,0.399,0.997,0.0486
+"smokeless","smokeless3_Current",0.921,0.672,1.262,0.605
+"smokeless","income$10K to $24K",0.994,0.745,1.327,0.9693
+"smokeless","income$25K to $49K",0.866,0.696,1.079,0.197
+"smokeless","income$50K to $99K",0.656,0.527,0.816,2e-04
+"smokeless","income$100K or more",0.501,0.386,0.65,0
+"smokeless","educationGED",1.211,0.848,1.73,0.2881
+"smokeless","educationHigh school",0.9,0.662,1.223,0.4955
+"smokeless","educationSome college",0.948,0.72,1.247,0.697
+"smokeless","educationBachelor or advanced",0.615,0.466,0.811,8e-04
+"smokeless","age_group25 to 34",0.781,0.665,0.918,0.0032
+"smokeless","age_group35 to 44",0.603,0.486,0.749,0
+"smokeless","age_group45 to 54",0.434,0.34,0.553,0
+"smokeless","age_group55 to 64",0.292,0.234,0.365,0
+"smokeless","age_group65 or more",0.221,0.167,0.291,0
+"smokeless","genderFemale",0.824,0.715,0.951,0.0087
+"smokeless","raceBlack",1.264,1.045,1.529,0.0164
+"smokeless","raceOther",1.203,0.994,1.456,0.057
+"smokeless","regionMidwest",1.096,0.87,1.381,0.4318
+"smokeless","regionSouth",0.81,0.645,1.016,0.0678
+"smokeless","regionWest",1.093,0.854,1.399,0.476
+"smokeless","bmiNormal",0.726,0.485,1.086,0.1173
+"smokeless","bmiOverweight",0.599,0.397,0.902,0.0148
+"smokeless","bmiObese",0.664,0.454,0.972,0.0356
+"pouches","pouches1_Ever",1.427,1.121,1.817,0.0044
+"pouches","pouches2_Past12M",0.844,0.596,1.194,0.3338
+"pouches","pouches3_Current",0.926,0.651,1.319,0.6675
+"pouches","income$10K to $24K",0.994,0.746,1.324,0.9646
+"pouches","income$25K to $49K",0.851,0.687,1.054,0.1379
+"pouches","income$50K to $99K",0.645,0.519,0.802,1e-04
+"pouches","income$100K or more",0.496,0.383,0.643,0
+"pouches","educationGED",1.228,0.866,1.742,0.2447
+"pouches","educationHigh school",0.91,0.67,1.235,0.5386
+"pouches","educationSome college",0.975,0.739,1.285,0.8545
+"pouches","educationBachelor or advanced",0.635,0.481,0.839,0.0018
+"pouches","age_group25 to 34",0.802,0.683,0.941,0.0075
+"pouches","age_group35 to 44",0.629,0.51,0.776,0
+"pouches","age_group45 to 54",0.461,0.361,0.589,0
+"pouches","age_group55 to 64",0.303,0.244,0.376,0
+"pouches","age_group65 or more",0.224,0.169,0.296,0
+"pouches","genderFemale",0.789,0.687,0.905,0.001
+"pouches","raceBlack",1.23,1.014,1.493,0.0359
+"pouches","raceOther",1.184,0.978,1.433,0.0825
+"pouches","regionMidwest",1.096,0.87,1.381,0.43
+"pouches","regionSouth",0.804,0.641,1.009,0.0599
+"pouches","regionWest",1.095,0.854,1.402,0.4697
+"pouches","bmiNormal",0.722,0.484,1.076,0.108
+"pouches","bmiOverweight",0.596,0.396,0.896,0.0136
+"pouches","bmiObese",0.657,0.451,0.957,0.0292
